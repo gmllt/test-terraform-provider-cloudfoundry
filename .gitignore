@@ -1,0 +1,8 @@
+.generated/*
+!.generated/.gitkeep
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!terraform.tfvars.sample

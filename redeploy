@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+
+cd "$DIR"
+
+./tf destroy -auto-approve
+./tf apply -auto-approve
